@@ -1,0 +1,5 @@
+/workspace/problem_027/CMakeFiles/code.dir
+/workspace/problem_027/CMakeFiles/attached_test.dir
+/workspace/problem_027/CMakeFiles/scope_test.dir
+/workspace/problem_027/CMakeFiles/edit_cache.dir
+/workspace/problem_027/CMakeFiles/rebuild_cache.dir
